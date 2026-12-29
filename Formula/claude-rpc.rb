@@ -6,8 +6,8 @@
 class ClaudeRpc < Formula
   desc "Discord Rich Presence for Claude Code: live model, project, tokens and stats"
   homepage "https://claude-rpc.com"
-  url "https://registry.npmjs.org/claude-rpc/-/claude-rpc-2.0.2.tgz"
-  sha256 "fdd389038403b88116c085b1e26a59c56f41a404103f8e5e906cb3ab44c041fa"
+  url "https://registry.npmjs.org/claude-rpc/-/claude-rpc-2.0.3.tgz"
+  sha256 "76fd754ee0ae30c409612890743258c46f6e4e27a1990e61798a59264a75ec09"
   license "MIT"
 
   depends_on "node"
